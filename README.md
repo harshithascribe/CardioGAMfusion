@@ -1,16 +1,5 @@
 # CardioGAM-Fusion++: Advanced AI-Powered Cardiovascular Risk Assessment System
 
-**Final Year Project - Computer Science/Information Technology**
-
-**Submitted by:** [Your Name]  
-**Roll Number:** [Your Roll Number]  
-**College:** [Your College Name]  
-**Department:**Information Technology  
-**Academic Year:** [Year]  
-**Project Supervisor:** [Supervisor Name]  
-
----
-
 ## Project Overview
 
 CardioGAM-Fusion++ represents a comprehensive cardiovascular risk assessment platform that integrates advanced machine learning ensemble techniques with a user-friendly web interface and robust database management system. The system achieves **99.80% prediction accuracy** through a sophisticated multi-modal pipeline that combines Autoencoder for ECG feature extraction, Generalized Additive Models (GAM) for tabular data analysis, Random Forest for residual modeling, and a meta-model for final ensemble predictions.
